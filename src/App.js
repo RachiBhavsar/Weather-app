@@ -1,6 +1,6 @@
 import axios from "axios";
 import "bootstrap/dist/css/bootstrap.min.css"
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import './App.css';
 
 function App() {
@@ -52,7 +52,7 @@ function App() {
 
           <div className="shadow rounded wetherResultBox">
             <img className="weathorIcon"
-              src="https://i.pinimg.com/originals/77/0b/80/770b805d5c99c7931366c2e84e88f251.png" />
+              src="https://i.pinimg.com/originals/77/0b/80/770b805d5c99c7931366c2e84e88f251.png  alt="weather icon"" />
 
             <h5 className="weathorCity">
               {data?.name}
